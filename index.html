@@ -1,0 +1,90 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Photo Gallery</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body onload="addTabFocus()">
+
+    <header>
+        <h1>Interactive Photo Gallery</h1>
+        <p>Discover the beauty of nature.</p>
+    </header>
+
+    <main>
+        <div id="image" aria-live="polite">
+            Hover over or focus on an image below to display it here.
+        </div>
+
+        <h2>Explore the Gallery</h2>
+
+        <section class="gallery" aria-label="Nature photographs">
+
+            <figure onmouseover="upDate(this)"
+                    onmouseleave="unDo()"
+                    onfocus="upDate(this)"
+                    onblur="unDo()">
+                <img src="https://images.unsplash.com/photo-1472396961693-142e6e269027?w=800"
+                     alt="Deer standing in a green forest">
+                <figcaption>Forest Wildlife</figcaption>
+            </figure>
+
+            <figure onmouseover="upDate(this)"
+                    onmouseleave="unDo()"
+                    onfocus="upDate(this)"
+                    onblur="unDo()">
+                <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=800"
+                     alt="Rocky mountain peaks beneath the sky">
+                <figcaption>Mountains</figcaption>
+            </figure>
+
+            <figure onmouseover="upDate(this)"
+                    onmouseleave="unDo()"
+                    onfocus="upDate(this)"
+                    onblur="unDo()">
+                <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800"
+                     alt="Sandy beach beside turquoise ocean water">
+                <figcaption>Ocean Beach</figcaption>
+            </figure>
+
+            <figure onmouseover="upDate(this)"
+                    onmouseleave="unDo()"
+                    onfocus="upDate(this)"
+                    onblur="unDo()">
+                <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?w=800"
+                     alt="Green hills covered with morning mist">
+                <figcaption>Green Hills</figcaption>
+            </figure>
+
+            <figure onmouseover="upDate(this)"
+                    onmouseleave="unDo()"
+                    onfocus="upDate(this)"
+                    onblur="unDo()">
+                <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=800"
+                     alt="Natural landscape illuminated by sunlight">
+                <figcaption>Landscape</figcaption>
+            </figure>
+
+            <figure onmouseover="upDate(this)"
+                    onmouseleave="unDo()"
+                    onfocus="upDate(this)"
+                    onblur="unDo()">
+                <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=800"
+                     alt="Sunlight passing through tall forest trees">
+                <figcaption>Forest</figcaption>
+            </figure>
+
+        </section>
+    </main>
+
+    <footer>
+        <p>Accessible Photo Gallery | Final Project</p>
+    </footer>
+
+</body>
+</html>
